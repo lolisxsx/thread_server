@@ -1,0 +1,14 @@
+Примерный вывод сервера (порядок строк может отличаться):
+
+Server is listening on port 8080. Press Ctrl+C to stop.
+Client connected: 127.0.0.1:53120 | active=1
+Client connected: 127.0.0.1:53122 | active=2
+Client connected: 127.0.0.1:53124 | active=3
+Received from 127.0.0.1:53120: Hello from client 1
+Received from 127.0.0.1:53122: Hello from client 2
+Received from 127.0.0.1:53124: Hello from client 3
+Client disconnected: 127.0.0.1:53120 | active=2
+Client disconnected: 127.0.0.1:53122 | active=1
+Client disconnected: 127.0.0.1:53124 | active=0
+Stopping server: waiting for active clients...
+Server stopped. All client connections are closed.
